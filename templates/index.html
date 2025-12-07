@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FakeNewsAI | Detect Fake News</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="card">
+            
+            <!-- Logo -->
+            <img src="/static/img/logo.png" alt="FakeNewsAI Logo" class="logo">
+
+            <h1>FakeNewsAI</h1>
+            <p class="subtitle">An AI-powered system to detect fake news instantly.</p>
+
+            <form action="/predict" method="POST">
+                <textarea name="news" placeholder="Paste your news text here..." required></textarea>
+
+                <button type="submit" class="btn">Check News</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
