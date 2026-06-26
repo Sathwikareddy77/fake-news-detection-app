@@ -1,4 +1,4 @@
-Got it! Here’s a **complete, simple README** that’s short, clear, and contains everything in one go:
+Here’s a **complete, simple README** that’s short, clear, and contains everything in one go:
 
 ````markdown
 # Fake News Detection App
@@ -43,7 +43,3 @@ python main.py
 
 ```
 
----
-
-If you want, I can also **add a section for dataset and model info** so it looks more professional on GitHub. Do you want me to do that?
-```
