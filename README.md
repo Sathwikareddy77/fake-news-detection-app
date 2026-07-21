@@ -1,4 +1,4 @@
-Here’s a **complete, simple README** that’s short, clear, and contains everything in one go:
+
 
 ````markdown
 # Fake News Detection App
